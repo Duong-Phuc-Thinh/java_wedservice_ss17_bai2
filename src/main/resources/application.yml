@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: ss17-jwt-security
+
+app:
+  jwt:
+    secret: "ss17-demo-secret-key-with-at-least-32-bytes-for-hs256"
+    expiration-ms: 3600000
